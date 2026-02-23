@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CardChoBanThan/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Card Cho Ban Than</title>
+</head>
+
+<body>
+    <div class="stars"></div>
+    <div class="card">
+        <div class="card-glow"></div>
+        <div class="cardImg">
+            <div class="imgBx">
+                <img src="../CardChoBanThan/13.jpg" alt="" class="">
+            </div>
+        </div>
+        <!-- Card content -->
+        <div class="content">
+            <div class="details">
+                <h2>Xuân Nhân <br> <span>Dev</span></h2>
+                <div class="data">
+                    <h3>Hehehehe</h3>
+                </div>
+                <!-- Action Button-->
+                <div class="actionBtn">
+                    <button>Thêm</button>
+                </div>
+            </div>
+        </div>
+        <div class="card_social" id="card-social">
+            <div class="card_social-control">
+                <!--Toggle Button-->
+                <div class="card_social-toggle" id="card-toggle">
+                    <i onclick="playSound_Toggle()" class="ri-add-line"></i>
+            <audio id="sound_Toggle" src="../CardChoBanThan/tunetank.com_option-hover-click.wav"></audio>
+                </div>
+                <span class="card_social-text">My Social Networks</span>
+
+                <!--Card Social-->
+                <ul class="card_social-list">
+
+                    <a onmouseover="playSound()" href="https://www.facebook.com/NhanGudBoiz" class="card_social-link">
+                        <i class="ri-facebook-line"></i>
+                    </a>
+                    <a onmouseover="playSound()" href="https://www.instagram.com/NhanGudBoiz" class="card_social-link">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                    <a onmouseover="playSound()" href="https://x.com/Xu4nNh4n_" class="card_social-link">
+                        <i class="ri-twitter-x-line"></i>
+                    </a>
+                    <a onmouseover="playSound()" href="https://www.youtube.com/@Xu4nNh4nn" class="card_social-link">
+                        <i class="ri-youtube-line"></i>
+                    </a>
+                <audio id="sound" src="../CardChoBanThan/tunetank.com_menu-option-hover.wav"></audio>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+    <script src="../CardChoBanThan/script.js"></script>
+</body>
+
+</html>
